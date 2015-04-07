@@ -9,3 +9,4 @@ Add yours to the list.
 * [http://csarven.ca/linked-statistical-data-analysis](http://csarven.ca/linked-statistical-data-analysis)
 * [http://csarven.ca/linked-sdmx-data](http://csarven.ca/linked-sdmx-data)
 * [http://csarven.ca/statistical-linked-dataspaces](http://csarven.ca/statistical-linked-dataspaces)
+* [Authoritative Linked Data descriptions of Debian source packages using ADMS.SW](http://www-public.telecom-sudparis.eu/~berger_o/papier-oss2013/)
