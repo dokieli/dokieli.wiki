@@ -9,3 +9,4 @@ Add yours to the list.
 * [Linked Statistical Data Analysis](http://csarven.ca/linked-statistical-data-analysis)
 * [Linked SDMX Data](http://csarven.ca/linked-sdmx-data)
 * [Authoritative Linked Data descriptions of Debian source packages using ADMS.SW](http://www-public.telecom-sudparis.eu/~berger_o/papier-oss2013/)
+* [Virtual Wallet](http://virtualwallet.org/paper/)
