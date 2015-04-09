@@ -10,3 +10,5 @@ Add yours to the list.
 * [Linked SDMX Data](http://csarven.ca/linked-sdmx-data)
 * [Authoritative Linked Data descriptions of Debian source packages using ADMS.SW](http://www-public.telecom-sudparis.eu/~berger_o/papier-oss2013/)
 * [Virtual Wallet](http://virtualwallet.org/paper/)
+* [Introducing OSLC, an open standard for interoperability of open source development tools](http://www-public.telecom-sudparis.eu/~berger_o/papier-icssea2011/papier-icssea2011.html)
+* [Weaving a semantic web across OSS repositories : unleashing a new potential for academia and practice](http://www-public.telecom-sudparis.eu/~berger_o/IJOSSP-2010-2/IJOSSP.html)
