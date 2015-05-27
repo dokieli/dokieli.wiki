@@ -12,3 +12,4 @@ Add yours to the list.
 * [Virtual Wallet](http://virtualwallet.org/paper/)
 * [Introducing OSLC, an open standard for interoperability of open source development tools](http://www-public.telecom-sudparis.eu/~berger_o/papier-icssea2011/papier-icssea2011.html)
 * [Weaving a semantic web across OSS repositories : unleashing a new potential for academia and practice](http://www-public.telecom-sudparis.eu/~berger_o/IJOSSP-2010-2/IJOSSP.html)
+* [How can scientific methods provide guidance for Semantic Web Research and Development?](http://folk.uio.no/kjekje/2015/noise-essay.html)
