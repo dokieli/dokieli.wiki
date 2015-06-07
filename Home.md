@@ -13,3 +13,4 @@ Add yours to the list.
 * [Introducing OSLC, an open standard for interoperability of open source development tools](http://www-public.telecom-sudparis.eu/~berger_o/papier-icssea2011/papier-icssea2011.html)
 * [Weaving a semantic web across OSS repositories : unleashing a new potential for academia and practice](http://www-public.telecom-sudparis.eu/~berger_o/IJOSSP-2010-2/IJOSSP.html)
 * [How can scientific methods provide guidance for Semantic Web Research and Development?](http://folk.uio.no/kjekje/2015/noise-essay.html)
+* [Roles and relationships as context-aware properties](http://rhiaro.co.uk/pub/cim14)
