@@ -14,4 +14,4 @@ Add yours to the list.
 * [Weaving a semantic web across OSS repositories : unleashing a new potential for academia and practice](http://www-public.telecom-sudparis.eu/~berger_o/IJOSSP-2010-2/IJOSSP.html)
 * [How can scientific methods provide guidance for Semantic Web Research and Development?](http://folk.uio.no/kjekje/2015/noise-essay.html)
 * [Roles and relationships as context-aware properties](http://rhiaro.co.uk/pub/cim14)
-* [Crowdsourcing Disagreement for Collecting Semantic Annotation](http://www.ancad.ro/2015/06/09/crowdsourcing-disagreement-for-collecting-semantic-annotation/)
+* [Crowdsourcing Disagreement for Collecting Semantic Annotation](http://www.ancad.ro/2015/06/09/crowdsourcing-disagreement-for-collecting-semantic-annotation)
