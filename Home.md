@@ -17,3 +17,5 @@ Add yours to the list.
 * [Crowdsourcing Disagreement for Collecting Semantic Annotation](http://www.ancad.ro/2015/06/09/crowdsourcing-disagreement-for-collecting-semantic-annotation)
 * [Designing a virtual laboratory for a relational database MOOC](http://www-inf.it-sudparis.eu/PROSE/csedu2015/)
 * [Requirements Engineering for Linked Research](http://renatostauffer.ch/requirements-engineering-for-linked-research)
+* [CrowdTruth Measures for Language Ambiguity](http://www.ancad.ro/2015/09/01/crowdtruth-measures-for-language-ambiguity)
+* [Achieving Expert-Level Annotation Quality with CrowdTruth](http://www.ancad.ro/2015/08/14/achieving-expert-level-annotation-quality-with-crowdtruth)
