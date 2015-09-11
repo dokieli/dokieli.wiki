@@ -19,3 +19,4 @@ Add yours to the list.
 * [Requirements Engineering for Linked Research](http://renatostauffer.ch/requirements-engineering-for-linked-research)
 * [CrowdTruth Measures for Language Ambiguity](http://www.ancad.ro/2015/09/01/crowdtruth-measures-for-language-ambiguity)
 * [Achieving Expert-Level Annotation Quality with CrowdTruth](http://www.ancad.ro/2015/08/14/achieving-expert-level-annotation-quality-with-crowdtruth)
+* [Foundation Document for the development of the Public Service Open Data Strategy](https://data.gov.ie/strategy)
