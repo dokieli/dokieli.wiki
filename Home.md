@@ -21,3 +21,4 @@ Add yours to the list.
 * [Achieving Expert-Level Annotation Quality with CrowdTruth](http://www.ancad.ro/2015/08/14/achieving-expert-level-annotation-quality-with-crowdtruth)
 * [Foundation Document for the development of the Public Service Open Data Strategy](https://data.gov.ie/strategy)
 * [Adaptive Linked Data-driven Web Components: Building Flexible and Reusable Semantic Web Interfaces](http://research.ld-r.org/adaptive-linked-data-driven-web-components)
+* [dokieli: decentralised authoring, annotations and social notifications](http://csarven.ca/dokieli)
