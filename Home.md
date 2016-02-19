@@ -1,6 +1,7 @@
 ##Examples in the Wild
 Add yours to the list.
 
+* [Linked Research](http://csarven.ca/linked-research)
 * [Call for Linked Research](http://csarven.ca/call-for-linked-research)
 * [Enabling Accessible Knowledge](http://csarven.ca/enabling-accessible-knowledge)
 * [Cooling Down Web Science](http://csarven.ca/cooling-down-web-science)
