@@ -23,3 +23,4 @@ Add yours to the list.
 * [Foundation Document for the development of the Public Service Open Data Strategy](https://data.gov.ie/strategy)
 * [Adaptive Linked Data-driven Web Components: Building Flexible and Reusable Semantic Web Interfaces](http://research.ld-r.org/adaptive-linked-data-driven-web-components)
 * [dokieli: decentralised authoring, annotations and social notifications](http://csarven.ca/dokieli)
+* [Linked Research: An Approach for Scholarly Communication](http://csarven.ca/linked-research-scholarly-communication)
