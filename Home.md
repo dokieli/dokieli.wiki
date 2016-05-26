@@ -1,6 +1,8 @@
 ##Examples in the Wild
 Add yours to the list.
 
+* [ACM SIG Proceedings Paper](https://dokie.li/acm-sigproc-sp)
+* [LNCS Author Guidelines](https://dokie.li/lncs-splnproc)
 * [Linked Research](http://csarven.ca/linked-research)
 * [Call for Linked Research](http://csarven.ca/call-for-linked-research)
 * [Enabling Accessible Knowledge](http://csarven.ca/enabling-accessible-knowledge)
