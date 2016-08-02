@@ -26,3 +26,4 @@ Add yours to the list.
 * [Adaptive Linked Data-driven Web Components: Building Flexible and Reusable Semantic Web Interfaces](http://research.ld-r.org/adaptive-linked-data-driven-web-components)
 * [dokieli: decentralised authoring, annotations and social notifications](http://csarven.ca/dokieli)
 * [Linked Research: An Approach for Scholarly Communication](http://csarven.ca/linked-research-scholarly-communication)
+* [Sparqlines: SPARQL to Sparkline](http://csarven.ca/sparqlines-sparql-to-sparkline)
