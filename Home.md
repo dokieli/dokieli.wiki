@@ -27,3 +27,6 @@ Add yours to the list.
 * [dokieli: decentralised authoring, annotations and social notifications](http://csarven.ca/dokieli)
 * [Linked Research: An Approach for Scholarly Communication](http://csarven.ca/linked-research-scholarly-communication)
 * [Sparqlines: SPARQL to Sparkline](http://csarven.ca/sparqlines-sparql-to-sparkline)
+* [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/www2017/workshop-proposal)
+* [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/eswc2017/workshop-proposal)
+* [Linked Data Notifications: resource-centric communication protocol](http://csarven.ca/linked-data-notifications)
