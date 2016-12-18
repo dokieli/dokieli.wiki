@@ -29,4 +29,4 @@ Add yours to the list.
 * [Sparqlines: SPARQL to Sparkline](http://csarven.ca/sparqlines-sparql-to-sparkline)
 * [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/www2017/workshop-proposal)
 * [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/eswc2017/workshop-proposal)
-* [Linked Data Notifications: resource-centric communication protocol](http://csarven.ca/linked-data-notifications)
+* [Linked Data Notifications: a resource-centric communication protocol](http://csarven.ca/linked-data-notifications)
