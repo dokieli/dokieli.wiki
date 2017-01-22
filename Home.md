@@ -36,3 +36,5 @@ Add yours to the list.
 * [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/www2017/workshop-proposal)
 * [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/eswc2017/workshop-proposal)
 * [Linked Data Notifications: a resource-centric communication protocol](http://csarven.ca/linked-data-notifications)
+* [Observing the decentralised social web 
+(one telescope at a time)](https://rhiaro.co.uk/2017/personal-web-observatory)
