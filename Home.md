@@ -38,3 +38,4 @@ Add yours to the list.
 * [Linked Data Notifications: a resource-centric communication protocol](http://csarven.ca/linked-data-notifications)
 * [Observing the decentralised social web 
 (one telescope at a time)](https://rhiaro.co.uk/2017/personal-web-observatory)
+* [Where is Web Science? From 404 to 200](http://csarven.ca/web-science-from-404-to-200)
