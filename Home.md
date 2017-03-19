@@ -1,4 +1,4 @@
-##Examples in the Wild
+## Examples in the Wild
 Add yours to the list.
 
 * [ACM SIG Proceedings Paper](https://dokie.li/acm-sigproc-sp)
@@ -41,3 +41,4 @@ Add yours to the list.
 (one telescope at a time)](https://rhiaro.co.uk/2017/personal-web-observatory)
 * [Where is Web Science? From 404 to 200](http://csarven.ca/web-science-from-404-to-200)
 * [Linking Research, the SCTA, LombardPress, and LinkedData Notifications](http://lombardpress.org/2017/01/24/linking-research/)
+* [Decentralised Authoring, Annotations and Notifications for a Read-Write-Web with dokieli](http://csarven.ca/dokieli-rww)
