@@ -33,8 +33,9 @@ Add yours to the list.
 * [Sparqlines: SPARQL to Sparkline](http://csarven.ca/sparqlines-sparql-to-sparkline)
 * [W3C Linked Data Notifications](https://www.w3.org/TR/ldn/)
 * [Linked Data Notifications Editor's Draft](https://linkedresearch.org/ldn/)
-* [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/www2017/workshop-proposal)
-* [Enabling Decentralised Scholarly Communication](https://linkedresearch.org/events/eswc2017/workshop-proposal)
+* [Enabling Decentralised Scholarly Communication (WWW 2017 workshop proposal)](https://linkedresearch.org/events/www2017/workshop-proposal)
+* [Enabling Decentralised Scholarly Communication (ESWC 2017 workshop proposal)](https://linkedresearch.org/events/eswc2017/workshop-proposal)
+* [Enabling Decentralised Scholarly Communication (ISWC 2017 workshop proposal)](https://linkedresearch.org/events/iswc2017/workshop-proposal)
 * [Linked Data Notifications: a resource-centric communication protocol](http://csarven.ca/linked-data-notifications)
 * [Observing the decentralised social web 
 (one telescope at a time)](https://rhiaro.co.uk/2017/personal-web-observatory)
