@@ -42,3 +42,4 @@ Add yours to the list.
 * [Where is Web Science? From 404 to 200](http://csarven.ca/web-science-from-404-to-200)
 * [Linking Research, the SCTA, LombardPress, and LinkedData Notifications](http://lombardpress.org/2017/01/24/linking-research/)
 * [Decentralised Authoring, Annotations and Notifications for a Read-Write Web with dokieli](http://csarven.ca/dokieli-rww)
+* [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)
