@@ -45,3 +45,4 @@ Add yours to the list.
 * [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)
 * [Utilising Semantic Web Ontologies to publish Experimental Workflows](https://openscience.adaptcentre.ie/publications/2017/eswc/)
 * [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)
+* [Reproducible software experiments through semantic configurations](https://linkedsoftwaredependencies.org/articles/reproducibility/)
