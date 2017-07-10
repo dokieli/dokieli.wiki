@@ -47,3 +47,4 @@ Add yours to the list.
 * [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)
 * [Reproducible software experiments through semantic configurations](https://linkedsoftwaredependencies.org/articles/reproducibility/)
 * [Scholarly Social Machines](http://www.oerc.ox.ac.uk/sites/default/files/users/user384/scholarly-social-machines.html)
+* [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)
