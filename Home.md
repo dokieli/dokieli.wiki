@@ -48,3 +48,4 @@ Add yours to the list.
 * [Reproducible software experiments through semantic configurations](https://linkedsoftwaredependencies.org/articles/reproducibility/)
 * [Scholarly Social Machines](http://www.oerc.ox.ac.uk/sites/default/files/users/user384/scholarly-social-machines.html)
 * [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)
+* [LOD-a-lot: A Queryable Dump of the LOD Cloud](https://aic.ai.wu.ac.at/qadlod/lodalot/iswc2017/)
