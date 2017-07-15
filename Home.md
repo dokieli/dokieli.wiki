@@ -44,7 +44,6 @@ Add yours to the list.
 * [Decentralised Authoring, Annotations and Notifications for a Read-Write Web with dokieli](http://csarven.ca/dokieli-rww)
 * [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)
 * [Utilising Semantic Web Ontologies to publish Experimental Workflows](https://openscience.adaptcentre.ie/publications/2017/eswc/)
-* [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)
 * [Reproducible software experiments through semantic configurations](https://linkedsoftwaredependencies.org/articles/reproducibility/)
 * [Scholarly Social Machines](http://www.oerc.ox.ac.uk/sites/default/files/users/user384/scholarly-social-machines.html)
 * [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)
