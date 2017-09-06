@@ -49,3 +49,4 @@ Add yours to the list.
 * [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)
 * [LOD-a-lot: A Queryable Dump of the LOD Cloud](https://aic.ai.wu.ac.at/qadlod/lodalot/iswc2017/)
 * [Understanding Knowledge Networks](http://www.tkuhn.org/pub/lodnets/knowledge-networks.html)
+* [LinkChains: Exploring the space of decentralised trustworthy Linked Data](http://blockchain.kmi.open.ac.uk/desemweb2017/desemweb2017.html)
