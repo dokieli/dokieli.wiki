@@ -51,3 +51,4 @@ Add yours to the list.
 * [Understanding Knowledge Networks](http://www.tkuhn.org/pub/lodnets/knowledge-networks.html)
 * [LinkChains: Exploring the space of decentralised trustworthy Linked Data](http://blockchain.kmi.open.ac.uk/desemweb2017/desemweb2017.html)
 * [Agent Server: Semantic Agent for Linked Data](https://agentsemantic.herokuapp.com/index.html)
+* [On a Web of Data Streams](https://w3id.org/wesp/web-of-data-streams)
