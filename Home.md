@@ -52,3 +52,4 @@ Add yours to the list.
 * [LinkChains: Exploring the space of decentralised trustworthy Linked Data](http://blockchain.kmi.open.ac.uk/desemweb2017/desemweb2017.html)
 * [Agent Server: Semantic Agent for Linked Data](https://agentsemantic.herokuapp.com/index.html)
 * [On a Web of Data Streams](https://w3id.org/wesp/web-of-data-streams)
+* [Declaratively Describing Responses of Hypermedia-Driven Web APIs](https://linkeddatafragments.github.io/Article-Declarative-Hypermedia-Responses/)
