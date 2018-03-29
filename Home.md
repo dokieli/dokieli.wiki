@@ -53,3 +53,4 @@ Add yours to the list.
 * [Agent Server: Semantic Agent for Linked Data](https://agentsemantic.herokuapp.com/index.html)
 * [On a Web of Data Streams](https://w3id.org/wesp/web-of-data-streams)
 * [Declaratively Describing Responses of Hypermedia-Driven Web APIs](https://linkeddatafragments.github.io/Article-Declarative-Hypermedia-Responses/)
+* [SCORVoc: Vocabulary-based Information Integration and Exchange in Supply Networks](http://np00.github.io/d/scorvoc)
