@@ -55,3 +55,4 @@ Add yours to the list.
 * [Declaratively Describing Responses of Hypermedia-Driven Web APIs](https://linkeddatafragments.github.io/Article-Declarative-Hypermedia-Responses/)
 * [SCORVoc: Vocabulary-based Information Integration and Exchange in Supply Networks](http://np00.github.io/d/scorvoc)
 * [OSTRICH: Versioned Random-Access Triple Store](https://rdfostrich.github.io/article-demo/)
+* [Comunica: a Modular SPARQL Query Engine for the Web](https://comunica.github.io/Article-ISWC2018-Resource/)
