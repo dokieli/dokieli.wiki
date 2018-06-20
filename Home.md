@@ -56,3 +56,5 @@ Add yours to the list.
 * [SCORVoc: Vocabulary-based Information Integration and Exchange in Supply Networks](http://np00.github.io/d/scorvoc)
 * [OSTRICH: Versioned Random-Access Triple Store](https://rdfostrich.github.io/article-demo/)
 * [Comunica: a Modular SPARQL Query Engine for the Web](https://comunica.github.io/Article-ISWC2018-Resource/)
+* [Versioned Querying with OSTRICH and Comunica
+in MOCHA 2018](https://rdfostrich.github.io/article-mocha-2018/)
