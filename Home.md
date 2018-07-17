@@ -58,3 +58,5 @@ Add yours to the list.
 * [Comunica: a Modular SPARQL Query Engine for the Web](https://comunica.github.io/Article-ISWC2018-Resource/)
 * [Versioned Querying with OSTRICH and Comunica
 in MOCHA 2018](https://rdfostrich.github.io/article-mocha-2018/)
+* [The Archive and Package (arcp) URI scheme](http://s11.no/2018/arcp.html)
+* [Capturing interoperable reproducible workflows with Common Workflow Language](http://s11.no/2018/cwl.html)
