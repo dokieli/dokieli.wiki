@@ -60,3 +60,4 @@ Add yours to the list.
 in MOCHA 2018](https://rdfostrich.github.io/article-mocha-2018/)
 * [The Archive and Package (arcp) URI scheme](http://s11.no/2018/arcp.html)
 * [Capturing interoperable reproducible workflows with Common Workflow Language](http://s11.no/2018/cwl.html)
+* [Triple Storage for Random-Access Versioned Querying of RDF Archives](https://rdfostrich.github.io/article-jws2018-ostrich/)
