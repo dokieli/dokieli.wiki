@@ -6,7 +6,11 @@ Markdown is a concise, readable text markup language which can also be used to w
 * Additional input formats (e.g. Word to Markdown to HTML)
 * Possibly normalize documents
 
-## TODO
+## Status
+
+*See a first implementation draft with a real-world article at https://github.com/jakobib/hypertext2019/blob/master/template.html*
+
+## Sketch of a workflos
 
 Create a HTML5 template:
 
