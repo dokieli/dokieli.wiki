@@ -28,7 +28,7 @@ Title | InboxSet | Has'grams
  [CrowdTruth Measures for Language Ambiguity](http://www.ancad.ro/2015/09/01/crowdtruth-measures-for-language-ambiguity)	 |
  [Achieving Expert-Level Annotation Quality with CrowdTruth](http://www.ancad.ro/2015/08/14/achieving-expert-level-annotation-quality-with-crowdtruth)	 |
  [Foundation Document for the development of the Public Service Open Data Strategy](https://data.gov.ie/strategy)	 |
- [Adaptive Linked Data-driven Web Components: Building Flexible and Reusable Semantic Web Interfaces](http://research.ld-r.org/adaptive-linked-data-driven-web-components)	 |
+ [Adaptive Linked Data-driven Web Components: Building Flexible and Reusable Semantic Web Interfaces](http://research.ld-r.org/adaptive-linked-data-driven-web-components)	 | | ✔
  [Linked Research](https://linkedresearch.org/)	 |
  [dokieli](https://dokie.li/)	 |
  [dokieli: decentralised authoring, annotations and social notifications](http://csarven.ca/dokieli)	 |
@@ -40,7 +40,7 @@ Title | InboxSet | Has'grams
  [Enabling Decentralised Scholarly Communication (ESWC 2017 workshop proposal)](https://linkedresearch.org/events/eswc2017/workshop-proposal)	 |
  [Enabling Decentralised Scholarly Communication (ISWC 2017 workshop proposal)](https://linkedresearch.org/events/iswc2017/workshop-proposal)	 |
  [Linked Data Notifications: a resource-centric communication protocol](http://csarven.ca/linked-data-notifications)	 |
- [Observing the decentralised social web 	 |
+ [Observing the decentralised social web](https://rhiaro.co.uk/2017/personal-web-observatory) 	 |
  [Where is Web Science? From 404 to 200](http://csarven.ca/web-science-from-404-to-200)	 |
  [Linking Research, the SCTA, LombardPress, and LinkedData Notifications](http://lombardpress.org/2017/01/24/linking-research/)	 |
  [Decentralised Authoring, Annotations and Notifications for a Read-Write Web with dokieli](http://csarven.ca/dokieli-rww)	 |
@@ -48,15 +48,15 @@ Title | InboxSet | Has'grams
  [Utilising Semantic Web Ontologies to publish Experimental Workflows](https://openscience.adaptcentre.ie/publications/2017/eswc/)	 | Yes
  [Reproducible software experiments through semantic configurations](https://linkedsoftwaredependencies.org/articles/reproducibility/)	 |
  [Scholarly Social Machines](http://www.oerc.ox.ac.uk/sites/default/files/users/user384/scholarly-social-machines.html)	 |
- [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)	 |
- [LOD-a-lot: A Queryable Dump of the LOD Cloud](https://aic.ai.wu.ac.at/qadlod/lodalot/iswc2017/)	 |
+ [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)	 ||✔
+ [LOD-a-lot: A Queryable Dump of the LOD Cloud](https://aic.ai.wu.ac.at/qadlod/lodalot/iswc2017/)	 ||✔
  [Understanding Knowledge Networks](http://www.tkuhn.org/pub/lodnets/knowledge-networks.html)	 |
  [LinkChains: Exploring the space of decentralised trustworthy Linked Data](http://blockchain.kmi.open.ac.uk/desemweb2017/desemweb2017.html)	 |
  [Agent Server: Semantic Agent for Linked Data](https://agentsemantic.herokuapp.com/index.html)	 |
  [On a Web of Data Streams](https://w3id.org/wesp/web-of-data-streams)	 |
  [Declaratively Describing Responses of Hypermedia-Driven Web APIs](https://linkeddatafragments.github.io/Article-Declarative-Hypermedia-Responses/)	 | Yes
  [SCORVoc: Vocabulary-based Information Integration and Exchange in Supply Networks](http://np00.github.io/d/scorvoc)	 |
- [OSTRICH: Versioned Random-Access Triple Store](https://rdfostrich.github.io/article-demo/)	 |
+ [OSTRICH: Versioned Random-Access Triple Store](https://rdfostrich.github.io/article-demo/)	 ||✔
  [Comunica: a Modular SPARQL Query Engine for the Web](https://comunica.github.io/Article-ISWC2018-Resource/)	 |
  [Versioned Querying with OSTRICH and Comunica	 |
 	 |
