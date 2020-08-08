@@ -58,7 +58,7 @@ Title | InboxSet | Has'grams
  [SCORVoc: Vocabulary-based Information Integration and Exchange in Supply Networks](http://np00.github.io/d/scorvoc)	 |
  [OSTRICH: Versioned Random-Access Triple Store](https://rdfostrich.github.io/article-demo/)	 ||✔
  [Comunica: a Modular SPARQL Query Engine for the Web](https://comunica.github.io/Article-ISWC2018-Resource/)	 |
- [Versioned Querying with OSTRICH and Comunica	 |
+ [Versioned Querying with OSTRICH and Comunica	](https://rdfostrich.github.io/article-mocha-2018/) |
 	 |
  [The Archive and Package (arcp) URI scheme](http://s11.no/2018/arcp.html)	 |
  [Capturing interoperable reproducible workflows with Common Workflow Language](http://s11.no/2018/cwl.html)	 |
