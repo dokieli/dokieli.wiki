@@ -1,9 +1,9 @@
 # Examples in the Wild
-## Add yours to the list.
+Add yours to the list.
 
 ## Breathing Examples
 
-| InboxSet | Has'grams |
+Title | InboxSet | Has'grams |
 ------------ | -------------
  [LNCS Author Guidelines](https://dokie.li/lncs-splnproc)	 |
  [Linked Research](http://csarven.ca/linked-research)	 |
@@ -41,12 +41,11 @@
  [Enabling Decentralised Scholarly Communication (ISWC 2017 workshop proposal)](https://linkedresearch.org/events/iswc2017/workshop-proposal)	 |
  [Linked Data Notifications: a resource-centric communication protocol](http://csarven.ca/linked-data-notifications)	 |
  [Observing the decentralised social web 	 |
-	 |
  [Where is Web Science? From 404 to 200](http://csarven.ca/web-science-from-404-to-200)	 |
  [Linking Research, the SCTA, LombardPress, and LinkedData Notifications](http://lombardpress.org/2017/01/24/linking-research/)	 |
  [Decentralised Authoring, Annotations and Notifications for a Read-Write Web with dokieli](http://csarven.ca/dokieli-rww)	 |
  [The Presentation of Self on a Decentralised Web](http://dr.amy.gy/)	 |
- [Utilising Semantic Web Ontologies to publish Experimental Workflows](https://openscience.adaptcentre.ie/publications/2017/eswc/)	 |
+ [Utilising Semantic Web Ontologies to publish Experimental Workflows](https://openscience.adaptcentre.ie/publications/2017/eswc/)	 | Yes
  [Reproducible software experiments through semantic configurations](https://linkedsoftwaredependencies.org/articles/reproducibility/)	 |
  [Scholarly Social Machines](http://www.oerc.ox.ac.uk/sites/default/files/users/user384/scholarly-social-machines.html)	 |
  [Genuine Semantic Publishing](http://www.tkuhn.org/pub/sempub/sempub.dokieli.html)	 |
@@ -55,7 +54,7 @@
  [LinkChains: Exploring the space of decentralised trustworthy Linked Data](http://blockchain.kmi.open.ac.uk/desemweb2017/desemweb2017.html)	 |
  [Agent Server: Semantic Agent for Linked Data](https://agentsemantic.herokuapp.com/index.html)	 |
  [On a Web of Data Streams](https://w3id.org/wesp/web-of-data-streams)	 |
- [Declaratively Describing Responses of Hypermedia-Driven Web APIs](https://linkeddatafragments.github.io/Article-Declarative-Hypermedia-Responses/)	 |
+ [Declaratively Describing Responses of Hypermedia-Driven Web APIs](https://linkeddatafragments.github.io/Article-Declarative-Hypermedia-Responses/)	 | Yes
  [SCORVoc: Vocabulary-based Information Integration and Exchange in Supply Networks](http://np00.github.io/d/scorvoc)	 |
  [OSTRICH: Versioned Random-Access Triple Store](https://rdfostrich.github.io/article-demo/)	 |
  [Comunica: a Modular SPARQL Query Engine for the Web](https://comunica.github.io/Article-ISWC2018-Resource/)	 |
@@ -63,10 +62,10 @@
 	 |
  [The Archive and Package (arcp) URI scheme](http://s11.no/2018/arcp.html)	 |
  [Capturing interoperable reproducible workflows with Common Workflow Language](http://s11.no/2018/cwl.html)	 |
- [Triple Storage for Random-Access Versioned Querying of RDF Archives](https://rdfostrich.github.io/article-jws2018-ostrich/)	 |
+ [Triple Storage for Random-Access Versioned Querying of RDF Archives](https://rdfostrich.github.io/article-jws2018-ostrich/)	 | Yes
  [Web Annotation as a First-Class Object](http://s11.no/2013/web-annotation/) (also at [arXiv:1310.6555](https://arxiv.org/html/1310.6555))	 |
  Web page of the [Software Architecture course](https://arquisoft.github.io/)	 |
- [Linked Specifications, Test Suites, and Implementation Reports](https://csarven.ca/linked-specifications-reports)	 |
+ [Linked Specifications, Test Suites, and Implementation Reports](https://csarven.ca/linked-specifications-reports)	 | Yes
  [Linked Research on the Decentralised Web](https://csarven.ca/linked-research-decentralised-web)	 |
 
 ## Examples @REST
