@@ -3,8 +3,8 @@ Add yours to the list.
 
 ## Breathing Examples
 
-Title | InboxSet | Has'grams |
------------- | -------------
+Title | InboxSet | Has'grams
+------------ | -------------  | -------------
  [LNCS Author Guidelines](https://dokie.li/lncs-splnproc)	 |
  [Linked Research](http://csarven.ca/linked-research)	 |
  [Call for Linked Research](http://csarven.ca/call-for-linked-research)	 |
