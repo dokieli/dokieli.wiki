@@ -1,4 +1,4 @@
-Markdown is a concise, readable text markup language which can also be used to write research papers. The most powerful Markdown application is Pandoc, a document processor that defines some Markdown extensions for citations, metadata etc. This Mardown dialect with some conventions could be used to generate HTML as expected by dokieli.
+Markdown is a concise, readable text markup language which can also be used to write research papers. The most powerful Markdown application is Pandoc, a document processor that defines some Markdown extensions for citations, metadata etc. This Markdown dialect with some conventions could be used to generate HTML as expected by dokieli.
 
 ## Motivation
 
